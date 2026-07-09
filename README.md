@@ -116,18 +116,6 @@ Production-ready React Native multi-environment setup.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=FaisalKhawaj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaisalKhawaj&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=FaisalKhawaj&theme=tokyonight&hide_border=true"/>
-</p>
-
----
 
 ## 🌐 Connect With Me
 
