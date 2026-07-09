@@ -3,7 +3,7 @@ Hi 👋, I'm Faisal Khawaj
 </h1>
 
 <h3 align="center">
-Senior React Native Engineer • Mobile Architect • Open Source Contributor
+Senior React Native Engineer • Senior Mobile Engineer • Mobile Architect • Open Source Contributor
 </h3>
 
 <p align="center">
