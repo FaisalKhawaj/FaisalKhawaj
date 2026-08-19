@@ -10,9 +10,7 @@ Senior React Native Engineer • Mobile Architect • Full-Stack Developer • O
 Building scalable, high-performance cross-platform mobile applications used by thousands of users worldwide.
 </p>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=FaisalKhawaj&label=Profile+Views&color=0e75b6&style=flat" />
-</p>
+
 
 ---
 
