@@ -101,6 +101,33 @@ I specialize in creating high-quality iOS & Android applications using **React N
 
 # ⭐ Featured Production Apps
 
+
+## 🛍️ TheraMilo — Platform connecting patients directly with Physiotherapists
+
+📱 **Website**
+https://theramilo.com/
+
+🤖 **Google Play**
+(https://play.google.com/store/apps/details?id=com.app.theramilo)
+
+I have developed my own Product "TheraMilo", a full-featured marketplace platform connecting patients with physiotherapists for clinical, online consultation and home-sessions.
+
+### Features
+
+- SafePay Payments
+- Real-time Booking System
+- Role-based Authentication
+- Push Notifications
+- Ratings & Reviews
+- Secure Payment Flow
+
+### Tech
+
+React Native • Node.js • PostGRES • Firebase • SafePay • Sentry • LogRocket
+
+---
+
+
 ## 🛍️ Zinga App — Marketplace Platform
 
 📱 **App Store**
