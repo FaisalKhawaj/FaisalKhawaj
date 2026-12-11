@@ -153,6 +153,23 @@ React Native • Node.js • MongoDB • Firebase • Stripe Connect • Sentry 
 
 ---
 
+## ❤️ Rabbit Hole
+🤖 **Google Play**
+https://play.google.com/store/apps/details?id=com.rabbitholeapp
+
+Modern social networking & dating platform.
+
+### Stack
+
+- React Native
+- NestJS
+- PostgreSQL
+- Firebase
+- AWS
+- RevenueCat
+
+---
+
 ## 💪 Promise — A Better You
 
 📱 **App Store**
@@ -181,15 +198,21 @@ React Native • React Query • REST APIs • Superwall • In-App Purchases �
 
 ## 🌐 SagaBuzz — Social Networking Platform
 
+A social networking platform focused on communities, messaging, and content sharing. This app got 5k+ downloads
+
+
 📱 **App Store**
 https://apps.apple.com/us/app/sagabuzz/id6502200022
 
-A social networking platform focused on communities, messaging, and content sharing.
+🤖 **Google Play**
+https://play.google.com/store/apps/details?id=com.irara.sagabuzz
+
 
 ### Features
 
 - Real-time Messaging
 - Social Feed
+- Music
 - Media Sharing
 - Authentication
 - Push Notifications
@@ -227,22 +250,13 @@ with automated environment configuration.
 
 # 🚀 Other Projects
 
-## ❤️ Rabbit Hole
-
-Modern social networking & dating platform.
-
-### Stack
-
-- React Native
-- NestJS
-- PostgreSQL
-- Firebase
-- AWS
-- RevenueCat
-
----
-
 ## ⚽ GGS Sporting
+
+📱 **App Store**
+https://apps.apple.com/us/app/good-game-sporting/id6745491835
+
+🤖 **Google Play**
+https://play.google.com/store/apps/details?id=com.ggs.app.layton
 
 Sports community platform featuring:
 
