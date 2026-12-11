@@ -104,7 +104,7 @@ I specialize in creating high-quality iOS & Android applications using **React N
 
 ## 🛍️ TheraMilo — Platform connecting patients directly with Physiotherapists
 
-📱 **Website**
+ **Website**
 https://theramilo.com/
 
 🤖 **Google Play**
